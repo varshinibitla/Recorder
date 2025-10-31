@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Recorder</string>
+	<string name="notification_channel_name">Recording</string>
+	<string name="notification_channel_desc">Live recording status</string>
+</resources>
+
